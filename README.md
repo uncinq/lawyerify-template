@@ -1,8 +1,8 @@
-# Hugolify template
+# Lawyerify template
 
 > Is a Github template for build easily a fast, accessible friendly and low carbon website!
 
-[![Hugolify](https://github.com/user-attachments/assets/1c96381d-9bf3-43a1-b1db-a6f5745042ae)](https://www.hugolify.io)
+![lawyerify](https://user-images.githubusercontent.com/4457294/218496662-aad1dff4-73a7-469e-aa6a-829522d0ec6b.png)
 
 ## Live demos
 
@@ -57,11 +57,9 @@ Each styling module ships its own PostCSS config (`postcss.config.cjs`), the pro
 
 See [hugolify-theme](https://github.com/Hugolify/hugolify-theme) for the full architecture and how to build your own module.
 
-## Hugolify v1
+## Lawyerify v1 (legacy)
 
-The v1 template (Bootstrap bundled in `hugolify-theme`) lives on the [`v1` branch](https://github.com/hugolify/hugolify-template/tree/v1).
-
-To move an existing v1 project to v2, follow the [migration guide](https://www.hugolify.io/docs/getting-started/migration/).
+Previous versions of this template (v1, then a first v2 not based on `hugolify-template`) live on the [`v1` branch](https://github.com/uncinq/lawyerify-template/tree/v1).
 
 ## Documentation
 

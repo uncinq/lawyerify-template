@@ -1,17 +1,18 @@
 {
-  "sum": "ddcb2b005ea554ab",
+  "sum": "ed6cc1678433f10b",
   "dependencySources": {
     "dependencies": {},
     "devDependencies": {
-      "@uncinq/component-tokens": "github.com/hugolify/hugolify-theme-design-system",
+      "@uncinq/component-tokens": "github.com/uncinq/lawyerify-theme/v2",
       "@uncinq/css-base": "github.com/hugolify/hugolify-theme-design-system",
       "@uncinq/css-components": "github.com/hugolify/hugolify-theme-design-system",
-      "@uncinq/design-tokens": "github.com/hugolify/hugolify-theme-design-system",
+      "@uncinq/design-tokens": "github.com/uncinq/lawyerify-theme/v2",
       "autoprefixer": "github.com/hugolify/hugolify-theme-design-system",
       "postcss": "github.com/hugolify/hugolify-theme-design-system",
       "postcss-cli": "github.com/hugolify/hugolify-theme-design-system",
       "postcss-custom-media": "github.com/hugolify/hugolify-theme-design-system",
-      "postcss-import": "github.com/hugolify/hugolify-theme-design-system"
+      "postcss-import": "github.com/hugolify/hugolify-theme-design-system",
+      "style-dictionary": "github.com/uncinq/lawyerify-theme/v2"
     }
   }
 }

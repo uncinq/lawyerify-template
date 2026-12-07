@@ -4,6 +4,6 @@ _merge: deep
 # https://www.hugolify.io/docs/admin/cms/sveltia-cms/
 admin:
   cms: sveltiacms
-  repo: Hugolify/hugolify-template # your repository, owner/name
+  repo: uncinq/lawyerify-template # your repository, owner/name
   auth:
     netlify_identity: false # Sveltia CMS signs in without Netlify Identity

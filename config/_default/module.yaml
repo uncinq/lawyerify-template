@@ -1,6 +1,20 @@
 imports:
+  - path: github.com/uncinq/lawyerify-theme/v2
+  # - path: github.com/uncinq/lawyerify-example-site/v2 # demo content
+
   # Content
   # -> Hugolify content types and taxonomies available https://www.hugolify.io/docs/sections/
+  - path: github.com/hugolify/hugolify-theme-posts-authors/v2
+  - path: github.com/hugolify/hugolify-theme-posts-categories/v2
+  - path: github.com/hugolify/hugolify-theme-posts-expertises/v2
+  - path: github.com/hugolify/hugolify-theme-posts-tags/v2
+  - path: github.com/hugolify/hugolify-theme-posts/v2
+
+  - path: github.com/hugolify/hugolify-theme-persons-expertises/v2
+  - path: github.com/hugolify/hugolify-theme-persons-statutes/v2
+  - path: github.com/hugolify/hugolify-theme-persons/v2
+
+  - path: github.com/hugolify/hugolify-theme-expertises/v2
 
   # Core theme
   - path: github.com/hugolify/hugolify-theme/v2

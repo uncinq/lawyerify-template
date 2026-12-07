@@ -1,10 +1,10 @@
 {
-  "name": "hugolify-template",
+  "name": "lawyerify-template",
   "version": "2.0.0",
-  "homepage": "https://www.hugolify.io",
-  "repository": "https://github.com/hugolify/hugolify-template",
+  "homepage": "https://www.lawyerify.io",
+  "repository": "https://github.com/uncinq/lawyerify-template",
   "bugs": {
-    "url": "https://github.com/hugolify/hugolify-template/issues"
+    "url": "https://github.com/uncinq/lawyerify-template/issues"
   },
   "author": {
     "email": "sebousan@gmail.com",
